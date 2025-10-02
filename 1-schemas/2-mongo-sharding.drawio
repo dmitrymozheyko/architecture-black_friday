@@ -1,0 +1,59 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="-H_mtQnk-PTXWXPvYvuk">
+    <mxGraphModel dx="1234" dy="834" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zA23MoTUsTF4_91t8viU-3" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="410" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zA23MoTUsTF4_91t8viU-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="zA23MoTUsTF4_91t8viU-3" target="PesDGkmSCWTFSpfrB9ic-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PesDGkmSCWTFSpfrB9ic-1" target="PesDGkmSCWTFSpfrB9ic-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PesDGkmSCWTFSpfrB9ic-1" target="PesDGkmSCWTFSpfrB9ic-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PesDGkmSCWTFSpfrB9ic-1" target="PesDGkmSCWTFSpfrB9ic-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-1" value="«MongoDB»&lt;br&gt;&lt;b&gt;Router&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="380" y="200" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-2" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" vertex="1" parent="PesDGkmSCWTFSpfrB9ic-1">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-3" value="«MongoDB»&lt;br&gt;&lt;b&gt;ConfigServer&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="670" y="200" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-4" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" vertex="1" parent="PesDGkmSCWTFSpfrB9ic-3">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-5" value="«MongoDB»&lt;br&gt;&lt;b&gt;Shard1&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="250" y="380" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-6" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" vertex="1" parent="PesDGkmSCWTFSpfrB9ic-5">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-7" value="«MongoDB»&lt;br&gt;&lt;b&gt;Shard2&lt;/b&gt;" style="html=1;dropTarget=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="510" y="380" width="180" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PesDGkmSCWTFSpfrB9ic-8" value="" style="shape=module;jettyWidth=8;jettyHeight=4;" vertex="1" parent="PesDGkmSCWTFSpfrB9ic-7">
+          <mxGeometry x="1" width="20" height="20" relative="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
